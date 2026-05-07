@@ -1,7 +1,7 @@
 [project]
-name = "src"
+name = "FinrixAI"
 version = "0.1.0"
-description = "Add your description here"
+description = "Autonomous Financial Fraud Investigation System powered by Agentic AI"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [

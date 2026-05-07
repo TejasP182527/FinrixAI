@@ -1,5 +1,5 @@
 def main():
-    print("Hello")
+    print("Welcome to FinrixAI!")
 
 
 if __name__ == "__main__":
