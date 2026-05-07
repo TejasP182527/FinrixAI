@@ -1,0 +1,24 @@
+Quick Start with uv
+===================
+
+1. **Clone the repository**
+	```
+	git clone <repo-url>
+	cd FinrixAI/src
+	```
+
+2. **Install dependencies**
+	```
+	uv pip install -r pyproject.toml
+	```
+	*(Or use the lock file for reproducible installs:)*
+	```
+	uv pip install --require-hashes -r uv.lock
+	```
+
+3. **Run the application**
+	```
+	uv run main.py
+	```
+
+The system will process a sample transaction and print investigation results to the terminal.

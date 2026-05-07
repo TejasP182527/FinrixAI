@@ -169,5 +169,3 @@ MIT License
 
 # 👨‍💻 Author
 - Tejas Pathak, Shubham Pande
-
-Built with Agentic AI, Graph Intelligence, and Financial Risk Analysis concepts.
